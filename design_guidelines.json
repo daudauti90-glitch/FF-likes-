@@ -1,0 +1,109 @@
+{
+  "theme_and_archetype": {
+    "domain": "Developer Tools / AI Assistant",
+    "theme": "Dark and Light Mode (Dark mode as default)",
+    "archetype": "Archetype 4 (Swiss & High-Contrast)",
+    "vibe": "Objective, rigid, functional, elite high-performance tech."
+  },
+  "colors": {
+    "global_rules": "No pure #000000 or #FFFFFF without purpose. Use high contrast. Avoid muddy greys, use tinted greys.",
+    "light_mode": {
+      "background": "#FDFDFD",
+      "foreground": "#0A0A0A",
+      "surface": "#F4F4F5",
+      "border": "#E5E5E5",
+      "primary": "#002FA7",
+      "primary_foreground": "#FFFFFF",
+      "accent": "#F4F4F5",
+      "text_muted": "#52525B"
+    },
+    "dark_mode": {
+      "background": "#0A0A0A",
+      "foreground": "#FAFAFA",
+      "surface": "#121212",
+      "border": "#27272A",
+      "primary": "#0055FF",
+      "primary_foreground": "#FFFFFF",
+      "accent": "#1E1E20",
+      "text_muted": "#A1A1AA"
+    }
+  },
+  "typography": {
+    "anti_default_rule": "No Inter or Roboto for headings. Optimize for character.",
+    "headings": {
+      "font": "Outfit",
+      "weights": ["font-bold", "font-black"],
+      "tracking": "tracking-tight",
+      "fallback": "Cabinet Grotesk"
+    },
+    "body": {
+      "font": "IBM Plex Sans",
+      "weights": ["font-normal", "font-medium"]
+    },
+    "code": {
+      "font": "JetBrains Mono",
+      "weights": ["font-normal"]
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    }
+  },
+  "layout_and_spacing": {
+    "strategy": "The 'Control Room' Grid. High density for dashboard, crisp functionality.",
+    "borders": "Grid Borders (Technical Look). 1px subtle borders (border-border), no soft drop shadows.",
+    "padding": "Generous spacing around major containers (p-8 or p-12). Dense padding inside chat bubbles (p-4).",
+    "chat_interface": "Sidebar for history (width 260px or similar), Main area for chat. Proactive prompt suggestions aligned to bottom.",
+    "mobile": "Mobile-first responsive. Hide sidebar behind a hamburger menu on mobile. Max image height 80vh."
+  },
+  "components": {
+    "ui_library": "Shadcn UI heavily customized to strip soft Vercel look. Use hard corners or minimal radius (max rounded-md).",
+    "buttons": "Square or minimal radius (rounded-md). Sharp hover states with explicit text color definitions.",
+    "chat_bubble_user": "Subtle background tint (bg-surface), flat, no shadow.",
+    "chat_bubble_ai": "Transparent background or very dark surface, separated by 1px bottom border.",
+    "code_block": "Must use a syntax highlighter component. Include a top bar with language label and copy button. Background deep black (even in light mode, or very dark grey) for contrast.",
+    "input_area": "Sticky at bottom. Rich textarea, auto-expanding. Enter to submit, Shift+Enter for new line."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Crisp. Background color shifts, explicit text colors. No slow mushy transitions.",
+    "chat_streaming": "Simulate token-by-token rendering visually if mocking, or prepare UI to handle streaming without layout shift.",
+    "accessibility": "Focus rings must be high contrast (ring-2 ring-primary). Add data-testid to all interactive elements."
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "installation": "yarn add @phosphor-icons/react",
+    "usage": "Use Phosphor icons in 'regular' or 'duotone' weight for dense developer tools."
+  },
+  "media_urls": {
+    "logo_dm_ai": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/51df50a0-62ef-4024-843f-77fa9bb3b372/images/e710e35fd4ee3af44dcc9a59ef0fc0756f5abceee870b4d775e368f30335edd5.png",
+      "description": "Minimalist geometric logo for DM AI. Place in Sidebar header or Auth page."
+    },
+    "ai_empty_state_graphic": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/51df50a0-62ef-4024-843f-77fa9bb3b372/images/2a3ab35379ec08d1585d378176cf719292d7f04457f4744a7c186e33ac7ceabd.png",
+      "description": "Abstract 3D AI graphic for 'New Chat' empty state in the center of the screen."
+    },
+    "auth_background_texture": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/51df50a0-62ef-4024-843f-77fa9bb3b372/images/4731edc5a4197dab9484a4c14d42d55d2382d86ceea01c0ae599442bc41bc69d.png",
+      "description": "Dark grainy texture for Auth page background."
+    },
+    "user_avatar": {
+      "url": "https://images.unsplash.com/photo-1752738372136-2602aaafdcb7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkZXZlbG9wZXIlMjBjb2RpbmclMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzUzMDUxMDJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Avatar for the logged-in user profile."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. Setup 'Outfit' (headings), 'IBM Plex Sans' (body), and 'JetBrains Mono' (code) via Google Fonts.",
+    "2. Install 'react-syntax-highlighter' for code blocks and '@phosphor-icons/react' for icons.",
+    "3. Implement the 'Control Room' grid layout for the dashboard (Sidebar + Main Chat).",
+    "4. Update the CSS variables in `index.css` to match the hex colors specified in this JSON (using their HSL equivalents).",
+    "5. Ensure all interactive elements include 'data-testid' properties.",
+    "6. Build a robust Chat UI: Code blocks MUST have syntax highlighting and a copy button.",
+    "7. Use the specific media URLs provided in 'media_urls' directly. DO NOT use placeholders.",
+    "8. Ensure mobile responsiveness with a collapsible sidebar (hamburger menu on small screens).",
+    "9. Create Auth (Login/Signup) pages using the provided auth background texture and logo."
+  ]
+}
