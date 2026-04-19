@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# Cybersecurity Mentor (Hinglish) - Termux Friendly
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ye repo beginner ko cybersecurity + coding me train karne ke liye banaya gaya hai, especially un learners ke liye jinke paas laptop/computer nahi hai aur jo **Termux (Android)** pe seekhna chahte hain.
 
-## Available Scripts
+## Kya milega?
+- 12-week structured roadmap (beginner → advanced defensive mindset)
+- Lesson 1 with concepts, hands-on tasks, quiz
+- Progress tracker (score + level upgrade)
+- Hinglish instructions
+- Legal and safe learning focus
+- Free Fire/backend bot attack defense guide + log detector tool
+- Free Fire API legal usage guide + API client template
 
-In the project directory, you can run:
+## Folder Structure
+- `cyber_mentor/mentor_cli.py` → Main training CLI
+- `cyber_mentor/roadmap_12_weeks.md` → Full week-wise roadmap
+- `cyber_mentor/termux_setup.md` → Step-by-step Termux setup
+- `cyber_mentor/free_fire_bot_protection.md` → Bot attack defense playbook
+- `cyber_mentor/bot_attack_detector.py` → Access log based suspicious IP detector
+- `cyber_mentor/free_fire_api_legal_guide.md` → Free Fire API legal guidance
+- `cyber_mentor/legal_api_client.py` → Authorized API testing template for Termux
 
-### `npm start`
+## Termux Setup
+Detailed guide: `cyber_mentor/termux_setup.md`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Quick commands:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+pkg update -y && pkg upgrade -y
+pkg install python git -y
+git clone <YOUR_GITHUB_REPO_URL>
+cd <YOUR_REPO_NAME>
+python cyber_mentor/mentor_cli.py
+```
 
-### `npm test`
+## Usage
+### Learning CLI
+```bash
+python cyber_mentor/mentor_cli.py
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Bot attack log analysis
+```bash
+python cyber_mentor/bot_attack_detector.py --log access.log --threshold 120
+```
 
-### `npm run build`
+### Legal API client template
+```bash
+python cyber_mentor/legal_api_client.py --base-url https://your-api.example.com --endpoint /health
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Menu se:
+1. naam set karo
+2. roadmap dekho
+3. lesson + tasks + quiz kholo
+4. score enter karo
+5. week complete mark karo
+6. progress track karo
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Safety Rules
+- Sirf legal labs me practice karo.
+- Unauthorized systems pe test mat karo.
+- Defensive learning pe focus karo.
+- Offensive or illegal hacking instructions intentionally include nahi ki gayi hain.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+Agar chaho to next step me main **Week 2-12 ke detailed daily lessons CLI me add** kar dunga.
